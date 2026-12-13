@@ -27,3 +27,9 @@ Survei & analisa → desain sistem → pengadaan material → instalasi & testin
 - [Beranda](https://suryagrid.timurintisinergi.co.id/): ringkasan solusi, kalkulator estimasi PLTS, proses layanan, FAQ.
 - [Kalkulator Estimasi](https://suryagrid.timurintisinergi.co.id/#kalkulator): perkiraan kWp, jumlah panel, penghematan, dan biaya dari tagihan listrik.
 - [FAQ](https://suryagrid.timurintisinergi.co.id/#faq): biaya, jenis sistem, PLTS untuk BTS, durasi instalasi, area layanan.
+
+## Halaman layanan
+- [PLTS Rumah (PLTS Atap)](https://suryagrid.timurintisinergi.co.id/layanan/plts-rumah/): Panel surya atap untuk rumah tinggal 1–5 kWp — sistem on-grid untuk menekan tagihan PLN, atau hybrid dengan baterai sebagai cadangan saat listrik padam.
+- [PLTS Bisnis & Industri](https://suryagrid.timurintisinergi.co.id/layanan/plts-bisnis-industri/): PLTS atap untuk ruko, kantor, gudang, dan pabrik — dirancang mengikuti profil beban siang hari agar penghematan listrik maksimal.
+- [PLTS Tower Telekomunikasi (BTS)](https://suryagrid.timurintisinergi.co.id/layanan/plts-tower-bts/): Sistem PLTS hybrid dan off-grid untuk BTS, repeater, dan microcell — mengurangi jam operasi genset dan konsumsi BBM, terutama di site remote.
+- [Pompa Air Tenaga Surya & PLTS Pertanian](https://suryagrid.timurintisinergi.co.id/layanan/pompa-air-tenaga-surya/): Pompa air tenaga surya untuk irigasi, perkebunan, dan peternakan, serta PLTS untuk cold storage dan fasilitas pertanian — tanpa BBM dan cocok untuk lokasi jauh dari jaringan PLN.
