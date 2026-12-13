@@ -33,3 +33,6 @@ Survei & analisa → desain sistem → pengadaan material → instalasi & testin
 - [PLTS Bisnis & Industri](https://suryagrid.timurintisinergi.co.id/layanan/plts-bisnis-industri/): PLTS atap untuk ruko, kantor, gudang, dan pabrik — dirancang mengikuti profil beban siang hari agar penghematan listrik maksimal.
 - [PLTS Tower Telekomunikasi (BTS)](https://suryagrid.timurintisinergi.co.id/layanan/plts-tower-bts/): Sistem PLTS hybrid dan off-grid untuk BTS, repeater, dan microcell — mengurangi jam operasi genset dan konsumsi BBM, terutama di site remote.
 - [Pompa Air Tenaga Surya & PLTS Pertanian](https://suryagrid.timurintisinergi.co.id/layanan/pompa-air-tenaga-surya/): Pompa air tenaga surya untuk irigasi, perkebunan, dan peternakan, serta PLTS untuk cold storage dan fasilitas pertanian — tanpa BBM dan cocok untuk lokasi jauh dari jaringan PLN.
+
+## Teks lengkap
+- https://suryagrid.timurintisinergi.co.id/llms-full.txt — isi semua halaman produk/layanan dalam teks biasa.
